@@ -1,3 +1,5 @@
 This is to do application Demo.
 
 --added portion for new tasks
+
+--added potion for delete tasks
